@@ -516,7 +516,7 @@ export function ReviewSplitScreen({
         <RideRow ride={ride} selected />
 
         {invitees.length > 0 && (
-          <div className="-mx-1 min-h-0 flex-1 overflow-y-auto px-1 pt-3">
+          <div className="-mx-1 min-h-0 flex-1 overflow-y-auto px-1 pb-2 pt-3">
             <div className="new-ui rounded-xl border p-3">
               <NewTag label="CO-PAYER STATUS" />
               <div className="flex items-center justify-between">
