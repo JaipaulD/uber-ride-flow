@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import type { ReactNode } from "react";
 import { Phone } from "@/components/uber/Phone";
+import { Prototype } from "@/components/uber/Prototype";
 import {
   AddCoPayersScreen,
   ChooseRideScreen,
@@ -153,8 +154,23 @@ function Index() {
           Amina, 22, is splitting a {"\u0024"}45 UberX home from Rogers Arena with two friends. Today she only finds out
           who pays after the car is booked. These screens move the invite — and her worst-case charge — before Request.
         </p>
+      </section>
 
-        <div className="mt-10 space-y-4 rounded-2xl bg-card p-6">
+      <section className="mx-auto max-w-7xl px-6 pt-10">
+        <div className="rounded-2xl bg-card p-6 md:p-8">
+          <h2 className="text-2xl font-bold tracking-tight">Try it</h2>
+          <p className="mt-1 text-sm text-muted-foreground">
+            Tap through Amina's phone. When she sends invites, accept on Maya's phone and watch the status update.
+          </p>
+          <div className="mt-6">
+            <Prototype />
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 pt-16">
+        <h2 className="text-2xl font-bold tracking-tight">Today vs. proposed</h2>
+        <div className="mt-6 space-y-4 rounded-2xl bg-card p-6">
           <FlowRow label="Today" items={currentFlow} />
           <div className="border-t" />
           <FlowRow label="Proposed" items={newFlow} />
@@ -171,7 +187,7 @@ function Index() {
 
       <section className="mx-auto max-w-7xl px-6 pt-16">
         <div className="flex items-end justify-between">
-          <h2 className="text-2xl font-bold tracking-tight">The flow, screen by screen</h2>
+          <h2 className="text-2xl font-bold tracking-tight">Every screen at a glance</h2>
           <span className="hidden items-center gap-2 text-sm text-muted-foreground md:flex">
             <span className="inline-block h-3 w-5 rounded-sm outline-2 outline-dashed outline-annotate" /> Dashed blue =
             new UI
