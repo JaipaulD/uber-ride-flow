@@ -28,7 +28,7 @@ export function Prototype() {
   const [invites, setInvites] = useState<Record<string, InviteStatus>>({});
   const [justAccepted, setJustAccepted] = useState<string | null>(null);
 
-  const ride = RIDES.find((r) => r.id === rideId) ?? RIDES[0];
+  const ride = RIDES.find((r) => r.id === rideId) ?? RIDES[0]!;
   const invitees: Invitee[] = CONTACTS.filter((c) => invites[c.id]).map((c) => ({
     contact: c,
     status: invites[c.id],

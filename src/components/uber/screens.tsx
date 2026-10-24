@@ -37,14 +37,14 @@ import {
 export const FARE = { total: 45.12, share: 15.04 };
 
 const RIDE_IMG: Record<RideId, string> = { x: carX, comfort: carComfort, xl: carXl };
-const UBER_X = RIDES[0];
+const UBER_X: Ride = RIDES[0]!;
 const SAMPLE_REVIEW: Invitee[] = [
-  { contact: CONTACTS[0], status: "accepted" },
-  { contact: CONTACTS[1], status: "waiting" },
+  { contact: CONTACTS[0]!, status: "accepted" },
+  { contact: CONTACTS[1]!, status: "waiting" },
 ];
 const SAMPLE_TRIP: Invitee[] = [
-  { contact: CONTACTS[0], status: "accepted" },
-  { contact: CONTACTS[1], status: "accepted" },
+  { contact: CONTACTS[0]!, status: "accepted" },
+  { contact: CONTACTS[1]!, status: "accepted" },
 ];
 
 function BackButton({ onClick }: { onClick?: () => void }) {
