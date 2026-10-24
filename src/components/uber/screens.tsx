@@ -505,11 +505,13 @@ export function ReviewSplitScreen({
   const notAccepted = invitees.filter((i) => i.status !== "accepted");
   const waitingNames = invitees.filter((i) => i.status === "waiting").map((i) => i.contact.first);
   const declinedNames = invitees.filter((i) => i.status === "declined").map((i) => i.contact.first);
+  // Give the sheet more room as more friends are added, so the max charge stays in view.
+  const sheetTop = 220 - Math.max(0, invitees.length - 2) * 55;
   return (
     <>
-      <MapView height={250} compact />
+      <MapView height={sheetTop + 30} compact />
       <BackButton onClick={onBack} />
-      <div className="sheet absolute inset-x-0 bottom-0 top-[220px] flex flex-col px-4 pt-2">
+      <div className="sheet absolute inset-x-0 bottom-0 flex flex-col px-4 pt-2" style={{ top: sheetTop }}>
         <div className="mx-auto mb-1 h-1 w-9 rounded-full bg-accent" />
         <RideRow ride={ride} selected />
 
