@@ -47,7 +47,7 @@ const SAMPLE_TRIP: Invitee[] = [
   { contact: CONTACTS[1]!, status: "accepted" },
 ];
 
-function BackButton({ onClick }: { onClick?: () => void }) {
+function BackButton({ onClick }: { onClick?: (() => void) | undefined }) {
   return (
     <button
       type="button"

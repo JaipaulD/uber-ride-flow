@@ -29,11 +29,11 @@ export function Prototype() {
   const [justAccepted, setJustAccepted] = useState<string | null>(null);
 
   const ride = RIDES.find((r) => r.id === rideId) ?? RIDES[0]!;
-  const invitees: Invitee[] = CONTACTS.filter((c) => invites[c.id]).map((c) => ({
-    contact: c,
-    status: invites[c.id],
-  }));
-  const mayaStatus: InviteStatus | "none" = invites.maya ?? "none";
+  const invitees: Invitee[] = CONTACTS.flatMap((c) => {
+    const status = invites[c.id];
+    return status ? [{ contact: c, status }] : [];
+  });
+  const mayaStatus: InviteStatus | "none" = invites["maya"] ?? "none";
 
   const respond = (id: string, status: InviteStatus) => {
     setInvites((prev) => (prev[id] === "waiting" ? { ...prev, [id]: status } : prev));
