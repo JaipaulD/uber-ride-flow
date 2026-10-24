@@ -371,8 +371,8 @@ export function OnTripScreen() {
       <div className="sheet absolute inset-x-0 bottom-0 top-[290px] flex flex-col px-4 pt-2">
         <div className="mx-auto mb-2 h-1 w-9 rounded-full bg-accent" />
         <div className="flex items-center justify-between border-b pb-3">
-          <div className="text-[17px] font-bold">Meet at Rogers Arena, Gate 6</div>
-          <div className="rounded-md bg-primary px-2 py-1 text-[14px] font-bold text-primary-foreground">3 min</div>
+          <div className="text-[17px] font-bold">Meet at Gate 6</div>
+          <div className="whitespace-nowrap rounded-md bg-primary px-2 py-1 text-[14px] font-bold text-primary-foreground">3 min</div>
         </div>
         <div className="flex items-center gap-3 py-3">
           <div className="relative">
@@ -400,14 +400,14 @@ export function OnTripScreen() {
         <div className="new-ui mt-5 rounded-xl bg-success-soft p-3">
           <NewTag label="SPLIT CONFIRMED" />
           <div className="flex items-center gap-2">
-            <div className="flex -space-x-2">
+            <div className="flex -space-x-1.5">
               <Avatar initials="AK" tone={1} size={26} className="ring-2 ring-success-soft" />
               <Avatar initials="MC" tone={2} size={26} className="ring-2 ring-success-soft" />
               <Avatar initials="JP" tone={3} size={26} className="ring-2 ring-success-soft" />
             </div>
             <div className="flex-1 leading-tight">
               <div className="text-[13px] font-bold">All 3 accepted</div>
-              <div className="text-[11.5px] text-muted-foreground">Jordan accepted 2 min ago</div>
+              <div className="text-[11.5px] text-muted-foreground">Jordan just accepted</div>
             </div>
             <div className="text-right leading-tight">
               <div className="text-[11px] text-muted-foreground">You pay</div>
