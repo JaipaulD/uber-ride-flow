@@ -169,6 +169,7 @@
     font-weight: 600;
     font-size: 16px;
     height: 50px;
+    flex-shrink: 0;
   }
   .uber-btn-secondary {
     background: var(--secondary);

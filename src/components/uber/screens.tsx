@@ -145,11 +145,11 @@ function PaymentRow({ label = "Visa •••• 4242" }: { label?: string }) {
 export function ChooseRideScreen() {
   return (
     <>
-      <MapView height={330} />
+      <MapView height={300} />
       <div className="absolute left-4 top-[56px] z-10 flex h-10 w-10 items-center justify-center rounded-full bg-screen shadow-md">
         <ArrowLeft className="h-5 w-5" />
       </div>
-      <div className="sheet absolute inset-x-0 bottom-0 top-[300px] flex flex-col px-4 pt-2">
+      <div className="sheet absolute inset-x-0 bottom-0 top-[268px] flex flex-col px-4 pt-2">
         <div className="mx-auto mb-2 h-1 w-9 rounded-full bg-accent" />
         <h3 className="text-center text-[16px] font-bold">Choose a ride</h3>
         <div className="mt-2 space-y-0.5">
