@@ -142,6 +142,9 @@ function Index() {
       <header className="bg-primary text-primary-foreground">
         <div className="mx-auto max-w-7xl px-6 py-5">
           <span className="text-2xl font-bold tracking-tight">Uber</span>
+          <p className="mt-2 text-xs font-medium opacity-70">
+            Concept prototype for a UBC case competition, not affiliated with Uber
+          </p>
         </div>
       </header>
 
