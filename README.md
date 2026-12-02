@@ -1,26 +1,37 @@
-# Uber Ride Flow
+# Uber Split Fare: concept prototype
 
-could you make so quick uber sketups for what the screens for this feature would look like and the flow and stuff it should look like uber as closely as possible.
+An interactive prototype of a new Uber rider feature: invite friends to split a fare **before** you request, and see the most you could be charged.
 
-This project was built with [Lovable](https://lovable.dev).
+**Live demo:** https://uber-ride-flow.lovable.app
 
-**Live app**: https://uber-ride-flow.lovable.app
+> Concept prototype built for a UBC case competition. Not affiliated with or endorsed by Uber.
 
-## Build with Lovable
+## The problem
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/3e76da72-4ebf-4cff-9ff3-be3a6a3d2a52).
+Today, Uber's Split Fare only starts after the ride is requested. The organizer sends invites mid-trip and covers any share a friend doesn't accept, usually without knowing that until the receipt arrives.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## The solution
 
-## Development
+- **An optional "Splitting with friends?" row** on the ride-selection screen, placed right above payment. Ignoring it books exactly like today.
+- **Invites go out before the ride is requested.** Each co-payer sees their exact share up front and accepts in one tap with a saved card.
+- **Live status and a max charge.** The organizer sees who has accepted and the most they could pay if someone doesn't.
+- **Request is never blocked.** Friends who haven't answered can still accept during the trip.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Try it
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+The demo shows two phones side by side: Amina, the organizer, and Maya, a co-payer. Send invites from Amina's phone, accept on Maya's, and watch the status update. Below the demo are a today-vs-proposed flow comparison and every screen at a glance.
+
+## Success metric
+
+**Organizer excess-payment rate:** the percentage of split-fare trips where the organizer ends up paying more than their agreed share.
+
+## Built with
+
+React, TypeScript, TanStack Start, Tailwind CSS and Vite. Prototyped with Lovable.
+
+## Run locally
+
+```bash
+npm install
 npm run dev
 ```
